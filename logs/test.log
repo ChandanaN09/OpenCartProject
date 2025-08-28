@@ -1,0 +1,783 @@
+[2025-08-25 20:05:50] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\AppData\Local\Temp\testng-eclipse-1795285641\testng-customsuite.xml"
+[2025-08-25 20:05:51] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 76 ms.
+[2025-08-25 20:05:51] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 4 ms.
+[2025-08-25 20:05:51] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:05:51] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:51] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:05:51] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:51] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:05:51] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:51] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 94 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 189 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\AppData\Local\Temp\testng-eclipse-1795285641\testng-customsuite.xml
+
+[2025-08-25 20:05:52] [INFO ] org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 15 ms.
+[2025-08-25 20:06:06] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-25 20:06:08] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-25 20:06:12] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-25 20:06:12] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-25 20:06:13] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@3eee3e2b: 359 ms
+[2025-08-25 20:06:13] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@dca2615: 3 ms
+[2025-08-25 20:06:13] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@6a0659ac: 60 ms
+[2025-08-25 20:06:13] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@3162743f: 15 ms
+[2025-08-25 20:06:13] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@47547132: 25 ms
+[2025-08-25 20:06:13] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@655523dd: 2 ms
+[2025-08-25 20:19:44] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\AppData\Local\Temp\testng-eclipse--313346292\testng-customsuite.xml"
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 9 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 25 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\AppData\Local\Temp\testng-eclipse--313346292\testng-customsuite.xml
+
+[2025-08-25 20:19:45] [INFO ] org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 11 ms.
+[2025-08-25 20:19:53] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-25 20:19:54] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-25 20:19:57] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-25 20:19:57] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-25 20:19:58] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@3eee3e2b: 316 ms
+[2025-08-25 20:19:58] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@dca2615: 3 ms
+[2025-08-25 20:19:58] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@6a0659ac: 28 ms
+[2025-08-25 20:19:58] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@3162743f: 17 ms
+[2025-08-25 20:19:58] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@47547132: 17 ms
+[2025-08-25 20:19:58] [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@655523dd: 1 ms
+[2025-08-25 20:55:23] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-25 20:55:24] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-25 20:55:43] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-25 20:55:44] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-25 20:55:48] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-25 20:55:49] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-25 20:56:57] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-25 20:56:58] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-25 20:57:07] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-25 20:57:08] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-25 20:57:12] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-25 20:57:12] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-25 21:01:09] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-25 21:01:10] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-25 21:01:35] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-25 21:01:37] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-25 21:01:41] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-25 21:01:42] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-25 21:22:27] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-25 21:22:28] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-25 21:22:52] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-25 21:22:53] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-25 21:22:59] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-25 21:22:59] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-26 11:15:10] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 11:15:11] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 11:15:28] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-26 11:19:15] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 11:19:16] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 11:19:27] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-26 11:30:41] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\testng.xml"
+[2025-08-26 11:30:43] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\testng.xml
+
+[2025-08-26 11:30:59] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-26 11:32:10] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\testng.xml"
+[2025-08-26 11:32:11] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\testng.xml
+
+[2025-08-26 11:37:38] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\testng.xml"
+[2025-08-26 11:37:38] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\testng.xml
+
+[2025-08-26 11:37:56] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-26 11:40:00] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\testng.xml"
+[2025-08-26 11:40:01] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\testng.xml
+
+[2025-08-26 11:40:48] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\testng.xml"
+[2025-08-26 11:40:49] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\testng.xml
+
+[2025-08-26 11:41:03] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-26 11:41:08] [INFO ] testCases.TC002_LoginTest - *********finished testcase********
+[2025-08-26 14:48:59] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 14:49:00] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 14:49:21] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:21] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:21] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:49:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:49:27] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:49:40] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 14:49:40] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:49:52] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 14:49:52] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:50:04] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 14:50:04] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:50:15] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 14:50:15] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:50:27] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 14:53:50] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 14:53:51] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 14:54:08] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:08] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:08] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:12] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:13] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:14] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:54:14] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:54:14] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:54:14] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:54:28] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 14:54:28] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:54:43] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 14:54:43] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:54:43] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:54:43] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:55:36] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 14:55:37] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 14:57:03] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 14:57:05] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 14:57:31] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:31] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:31] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:34] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:34] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:34] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:34] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:34] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:34] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:35] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 14:57:36] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 14:57:37] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:57:51] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 14:57:51] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:58:03] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 14:58:03] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:58:14] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 14:58:14] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:58:25] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 14:58:25] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 14:58:38] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 15:02:04] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 15:02:05] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 15:02:22] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:22] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:22] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:28] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:28] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:28] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:28] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:02:28] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:02:28] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:02:28] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:02:29] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:02:30] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:02:31] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:02:32] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:11:05] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 15:11:13] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 15:12:00] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:00] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:00] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:04] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:12:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:12:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:12:06] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:12:25] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:12:35] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:12:46] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:12:56] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:27:54] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 15:27:56] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 15:28:21] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:21] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:21] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:25] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:26] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 15:28:27] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 15:28:27] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:28:32] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:28:42] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:28:52] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 15:29:02] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:01:46] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 16:01:47] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 16:02:02] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:02] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:02] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:05] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:06] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:02:07] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:02:07] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:02:10] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:02:21] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:02:31] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:02:41] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:29:36] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 16:29:37] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 16:29:53] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:53] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:53] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:29:57] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:29:57] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:30:02] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 16:30:02] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:30:05] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:30:22] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:30:35] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 16:30:35] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:30:39] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 16:35:32] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-26 16:35:33] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml
+
+[2025-08-26 16:35:52] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:52] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:52] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:54] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:54] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:54] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:54] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:54] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:54] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:55] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[2025-08-26 16:35:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[2025-08-26 16:35:56] [DEBUG] org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[2025-08-26 16:35:56] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:36:01] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 16:36:01] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:36:23] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:36:27] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:36:39] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-26 16:36:39] [INFO ] testCases.TC003_LoginDDT - *****Starting TC003_LoginData*****
+[2025-08-26 16:36:42] [INFO ] testCases.TC003_LoginDDT - *****Finished TC003_LoginData*****
+[2025-08-28 15:07:04] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\grouping.xml"
+[2025-08-28 15:07:06] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\grouping.xml
+
+[2025-08-28 15:07:40] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-28 15:07:44] [INFO ] testCases.TC002_LoginTest - *********finished testcase********
+[2025-08-28 15:10:46] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\grouping.xml"
+[2025-08-28 15:10:46] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\grouping.xml
+
+[2025-08-28 15:10:57] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-28 15:10:58] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-28 15:11:06] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-28 15:11:06] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-28 15:11:19] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-28 15:11:22] [INFO ] testCases.TC002_LoginTest - *********finished testcase********
+[2025-08-28 16:54:39] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\grouping.xml"
+[2025-08-28 16:54:40] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\grouping.xml
+
+[2025-08-28 16:54:55] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-28 16:54:56] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-28 16:55:00] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-28 16:55:00] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-28 16:55:15] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-28 16:55:20] [INFO ] testCases.TC002_LoginTest - *********finished testcase********
+[2025-08-28 16:56:44] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\grouping.xml"
+[2025-08-28 16:56:45] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\grouping.xml
+
+[2025-08-28 16:56:54] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-28 16:56:55] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-28 16:56:58] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-28 16:56:58] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-28 16:57:08] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-28 16:57:11] [INFO ] testCases.TC002_LoginTest - *********finished testcase********
+[2025-08-28 16:58:45] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\grouping.xml"
+[2025-08-28 16:58:47] [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A1\TechAcademy_Project\OpenCartProject\grouping.xml
+
+[2025-08-28 16:58:58] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-28 16:58:59] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-28 16:59:03] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-28 16:59:03] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-28 16:59:15] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-28 18:35:01] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-28 18:35:23] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-28 18:35:25] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-28 18:35:28] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-28 18:35:28] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-28 18:35:42] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-28 18:36:52] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-28 18:37:08] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-28 18:37:09] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-28 18:37:13] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-28 18:37:13] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-28 18:37:27] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-28 18:37:31] [INFO ] testCases.TC002_LoginTest - *********finished testcase********
+[2025-08-28 18:58:46] [DEBUG] org.testng.TestNG - suiteXmlPath: "C:\Users\A1\TechAcademy_Project\OpenCartProject\master.xml"
+[2025-08-28 18:59:02] [INFO ] testCases.TC001_AccountRegistrationTest - ***Starting Testcase****
+[2025-08-28 18:59:03] [INFO ] testCases.TC001_AccountRegistrationTest - Clicked on Registration link
+[2025-08-28 18:59:07] [INFO ] testCases.TC001_AccountRegistrationTest - Validating excpeted meaasge
+[2025-08-28 18:59:07] [INFO ] testCases.TC001_AccountRegistrationTest - ********finished Testcase********
+[2025-08-28 18:59:26] [INFO ] testCases.TC002_LoginTest - *****starting TC002_logintest*****
+[2025-08-28 18:59:31] [INFO ] testCases.TC002_LoginTest - *********finished testcase********
